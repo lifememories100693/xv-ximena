@@ -3675,7 +3675,7 @@ margin: 0;
     left: 0;
 }
 
-/* FLORES - PAPÁS Y PADRINOS */
+/* FLORES - SECCIÓN DE PADRES */
 #papas {
     position: relative;
     overflow: hidden;
@@ -3684,10 +3684,11 @@ margin: 0;
 
 #papas .flor-decorativa {
     position: absolute;
-    width: 260px;
+    width: 180px;
     height: auto;
     z-index: -1;
     pointer-events: none;
+    opacity: 0.55;
 }
 
 #papas .flor-superior {
@@ -3698,6 +3699,24 @@ margin: 0;
 #papas .flor-inferior {
     bottom: 0;
     left: 0;
+}
+
+/* AJUSTE PARA CELULARES */
+@media (max-width: 600px) {
+    #papas .flor-decorativa {
+        width: 95px;
+        opacity: 0.35;
+    }
+
+    #papas .flor-superior {
+        top: 5px;
+        right: -10px;
+    }
+
+    #papas .flor-inferior {
+        bottom: 5px;
+        left: -10px;
+    }
 }
 
 /* FLORES - AGENDA */
@@ -4068,6 +4087,12 @@ gap: 3px;
     background-size: contain;
     z-index: -1;
     pointer-events: none;
+}
+
+/* QUITAR FLORES DE LA PORTADA */
+.hero::after,
+.hero-contenido::before {
+    display: none !important;
 }
 
 /* =========================================
